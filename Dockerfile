@@ -7,6 +7,6 @@ COPY    . .
 RUN     GO_MODULE=github.com/clintonveterinaryclinic/transcription-fake-microphone ./local-dev/apply-proto-go.sh
 RUN     CGO_ENABLED=0 go build -o /app .
 
-# Only the file, for build.sh
+# Only the file, for make build
 FROM    scratch AS binary
 COPY    --from=build /app /transcription-fake-microphone

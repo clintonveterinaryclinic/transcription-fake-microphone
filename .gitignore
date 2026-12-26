@@ -17,5 +17,5 @@ visit.json
 # Generated from the protos
 src/generated
 
-# From build.sh
+# From make build
 /dist

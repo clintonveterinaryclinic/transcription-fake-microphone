@@ -8,7 +8,7 @@ This needs Docker to build, and `ffmpeg` to run:
 ```
 git clone --recurse-submodules https://github.com/clintonveterinaryclinic/transcription-fake-microphone.git
 cd transcription-fake-microphone
-./build.sh
+make build
 ./dist/transcription-fake-microphone ~/demo
 ```
 Put the files in `~/demo`, or any other directory. Then add `http://localhost:8082` as a microphone server in the app, and pick a file as the microphone of a room.
@@ -25,6 +25,7 @@ It only accepts connections from the same computer. For another address, use `-a
 ## Developing
 The protos are in the `local-dev` submodule. This generates the Go code, and needs `protoc` and the Go plugins from the `Dockerfile`:
 ```
-GO_MODULE=github.com/clintonveterinaryclinic/transcription-fake-microphone ./local-dev/apply-proto-go.sh
-go run . ~/demo
+make proto
+make run
 ```
+`make run` uses the files in `~/demo`. For another directory, add `DIR=`. `make help` shows what else there is.
