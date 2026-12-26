@@ -1,0 +1,21 @@
+# Never commit recordings, they can have clients in them
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[fF][lL][aA][cC]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.[wW][mM][aA]
+*.[mM][pP]4
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+visit.json
+/demo
+
+# Generated from the protos
+src/generated
+
+# From build.sh
+/dist

@@ -1,0 +1,7 @@
+# Only what the build needs, so recordings never get in
+*
+!main.go
+!go.mod
+!go.sum
+!local-dev/apply-proto-go.sh
+!local-dev/proto
